@@ -1,0 +1,1 @@
+GitHub Copilot in VS Code doesn't let users edit its built-in system prompt: the Copilot Chat extension builds it in code for each request, and changing it would mean forking the open-source extension. Instead, Copilot lets you add your own rules in a .github/copilot-instructions.md or AGENTS.md file, which VS Code adds to the system prompt of every chat request
