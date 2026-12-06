@@ -45,3 +45,19 @@
 | OS7. Consistency across requirements - consistent language and vocabulary, no semantically contradictive/conflicting requirements | Yes | 0.33 | |
 | OS8. Completeness - Make sure not to ignore requirements from the input documents | Yes | 0.33 | |
 | OS9. Blacklist - if an identified requirement is discarded because it is confiting, or nonsensical, it should also be recorded in separate section with explanation why it was discarded | Yes | 0.33 | |
+
+# Week 05 Designing
+- Awarded: 5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 1.5b
+- Commentary: cool that you paid a great deal of attention to requirements analysis, grouping user stories, so that the later architecture exploration has much stronger and concise basis; same way, after architectures were proposed, you paid a lot of attention to stronger synthesis, by making comparisons across different aspects, and by creating the scoring matrix (at least the 'less obvious' gradings were explained, that is very cool touch); the 'one-sentence summary' concludes it nicely - that is something an ADR needs
+
+## Task 2
+- Awarded: 1.5b
+- Commentary: so, I take it ADR-001 is for overall architecture, and others are for some concrete subparts/functionalities? that certainly enables delegation of different ADRs to different (subsets of) stakeholders; bit unusual, but as long everyone involved know to refer to a repository of ADRs rather than a single file, this can work; I can imagine the need for a process that would build a single PDF from all these MD sources for archival/processing/communication processes, but it enables nice modularization of work (that would especially work if several teams/companies were involved and microservices architectures was selected); 
+
+## Task 3
+- Awarded: 2b
+- Commentary: no skill creation will probably enable 1:1 exact output as the full conversation, but good that you did not observe (noteworthy) quality drops in the output; even if so, the skill could be refined; but the less pressure on your involvement/prompt detail is exactly what we were going for - you walked a path once with all the hurdles and difficulties, now you should be able to reapeat it will much less effort; very cool that you created several skills for 'atomic' tasks - that way, you can perform them individually; also great that you enlisted additional files for the skills, e.g. templates; note that skills can also feature runnable code, e.g. for deterministic quality gates; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
