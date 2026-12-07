@@ -1,0 +1,18 @@
+<!-- Created by: Copilot SDK Assistant (model name unavailable in runtime context) -->
+
+# Local Guidance: `dragon-rider-store-knot-weaver`
+
+Follow the applicable ancestor `AGENTS.md` instructions. This file adds context for this directory and its descendants.
+
+## Directory context
+- Neo4j-backed persistence adapter; keep graph labels, relationships, and query mapping consistent with the shared store contracts.
+- Focused verification from the repository root: `mvn -pl dragon-rider-store-knot-weaver -am test`. Check for backend-specific requirements before running integration tests.
+- Files here include `pom.xml`, `README.md`.
+- Subdirectories include `src/`.
+
+## Repository rules
+- This is a legacy multi-module Maven project. The parent POM is authoritative for module membership, shared dependency versions, and compiler settings; retain Java 8 source/target compatibility.
+- Keep changes inside this DragonRider checkout and the module responsible for the behavior. Preserve public APIs, feature/property semantics, persistence interfaces, and existing serialized or database formats unless the task explicitly changes them.
+- For a storage adapter, maintain the contracts defined by `dragon-rider-core`; do not silently change behavior across other adapters. Update focused tests and relevant fixtures when behavior or a schema changes.
+- Tests use the existing Maven/JUnit 4 setup. Start with `mvn -pl <module> -am test` from this repository root; inspect that module's POM and tests first because some adapters may require backend-specific services or fixtures. Run broader reactor tests when the change warrants it.
+- Avoid unrelated dependency/version upgrades and unrelated formatting. Keep credentials and real service secrets out of source, test fixtures, and generated documentation.
