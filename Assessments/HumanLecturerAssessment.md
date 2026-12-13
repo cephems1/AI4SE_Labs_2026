@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: no skill creation will probably enable 1:1 exact output as the full conversation, but good that you did not observe (noteworthy) quality drops in the output; even if so, the skill could be refined; but the less pressure on your involvement/prompt detail is exactly what we were going for - you walked a path once with all the hurdles and difficulties, now you should be able to reapeat it will much less effort; very cool that you created several skills for 'atomic' tasks - that way, you can perform them individually; also great that you enlisted additional files for the skills, e.g. templates; note that skills can also feature runnable code, e.g. for deterministic quality gates; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice; cool that you also did the cleanup
+
+## Task 2
+- Awarded: 1b
+- Commentary: AST-based chunking with length-based fallback with overlap is exactly the fitting approach here; great that you recognize the need for fallback despite no applicable instance in the example repository; note that non-code files might also be relevant and should not be excluded
+
+## Task 3
+- Awarded: 2b
+- Commentary: cool that you made the comparison of embedder models to pick the fitting one; also cool that you took extra time to consider what to embed - you are right that e.g. LLM summaries would be computationally expensive; npy for storage is nice, the only cooller thing would be to have tried using a vector database
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice; cool that you went an extra mile by considering search, ranking and filtering algorithms
+
+## Task 5
+- Awarded: 1b
+- Commentary: cool that you went an extra mile by comparing all LLMs; also great that you analyse failing cases and recognize the causes for errors such as the 'silent conventions' (others point out contradicting code an in-code descriptions for one method)
+
+## Bonus 1
+- Awarded: 0b
+- Commentary: nothing submitted
